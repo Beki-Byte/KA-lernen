@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>GK KA-Training</title>
-  <meta name="description" content="Lernseite für die GK-Klassenarbeit Klasse 9 (Baden-Württemberg): Gemeinde, Politikzyklus, Partizipation, Medien, digitale Medien, Operatoren.">
-  <meta name="theme-color" content="#c8372d">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🏛️%3C/text%3E%3C/svg%3E">
+  <title>Physik KA-Training</title>
+  <meta name="description" content="Lernseite Physik Klasse 9: E-Lehre, Magnetismus, Induktion, Lorentzkraft, Motor und Generator, Transformator.">
+  <meta name="theme-color" content="#1d4fa0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E⚡%3C/text%3E%3C/svg%3E">
   <script>
     // Theme früh setzen, damit nichts flackert
     (function () {
       var t = null;
-      try { t = localStorage.getItem('gk:theme'); } catch (e) {}
+      try { t = localStorage.getItem('phy:theme'); } catch (e) {}
       if (t) t = JSON.parse(t);
       if (!t) t = (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
       document.documentElement.setAttribute('data-theme', t);
@@ -23,7 +23,7 @@
   <header class="topbar">
     <a href="#/" class="brand" aria-label="Zur Startseite">
       <svg class="brand-gear" viewBox="0 0 64 64" aria-hidden="true"><use href="#gear"/></svg>
-      <span>GK <b>KA-Training</b></span>
+      <span>Physik <b>KA-Training</b></span>
     </a>
     <nav class="topnav">
       <a href="#/" data-nav="home">Themen</a>
@@ -39,24 +39,24 @@
   <main id="app" tabindex="-1"></main>
 
   <footer class="footer">
-    <p>GK Klasse 9 · Lernseite zur Klassenarbeit am 25.11. · Fortschritt wird nur in diesem Browser gespeichert.</p>
+    <p>Physik Klasse 9 · Elektromagnetismus · Fortschritt wird nur in diesem Browser gespeichert.</p>
   </footer>
 
   <!-- wiederverwendbares Zahnrad-Symbol -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <defs>
       <symbol id="gear" viewBox="0 0 64 64">
-        <path fill="currentColor" d="M32 3 4 18v6h56v-6zM8 27h8v24H8zm12 0h8v24h-8zm16 0h8v24h-8zm12 0h8v24h-8zM4 54h56v7H4z"/>
+        <path fill="currentColor" d="M37 2 10 36h17l-5 26 32-38H36z"/>
       </symbol>
     </defs>
   </svg>
 
-  <script src="content/gemeinde.js"></script>
-  <script src="content/zyklus.js"></script>
-  <script src="content/partizipation.js"></script>
-  <script src="content/medien.js"></script>
-  <script src="content/digital.js"></script>
-  <script src="content/methoden.js"></script>
+  <script src="content/elehre.js"></script>
+  <script src="content/magnetismus.js"></script>
+  <script src="content/induktion.js"></script>
+  <script src="content/lorentz.js"></script>
+  <script src="content/motor.js"></script>
+  <script src="content/trafo.js"></script>
   <script src="content/spickzettel.js"></script>
   <script src="js/sims.js"></script>
   <script src="js/app.js"></script>

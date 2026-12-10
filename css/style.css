@@ -11,10 +11,10 @@
   --text: #1c232d;
   --muted: #5b6573;
   --border: #dcd6c8;
-  --accent: #c8372d;
-  --accent-strong: #a02a21;
-  --accent-soft: #fbe3e0;
-  --steel: #2a56a5;
+  --accent: #e08a00;
+  --accent-strong: #b06a00;
+  --accent-soft: #fff0d6;
+  --steel: #1d4fa0;
   --steel-soft: #e0e8f6;
   --ok: #2e8b57;
   --ok-soft: #dcf1e4;
@@ -37,9 +37,9 @@
   --text: #e7eaef;
   --muted: #9aa5b4;
   --border: #2e3744;
-  --accent: #ff7b6b;
-  --accent-strong: #ff9d90;
-  --accent-soft: #3d1f1c;
+  --accent: #ffb020;
+  --accent-strong: #ffc85a;
+  --accent-soft: #3a2c10;
   --steel: #7ea6f0;
   --steel-soft: #1c2c3c;
   --ok: #4cc58a;
@@ -447,3 +447,14 @@ input[type="range"] { width: 100%; accent-color: var(--accent); height: 28px; }
 .figure.wide { overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .figure.wide svg { min-width: 520px; }
 @media (max-width: 560px) { .figure.wide figcaption::after { content: " (← seitlich wischen →)"; } }
+
+/* ---------- Physik-Trainer ---------- */
+.lz-stage svg { width: 100%; max-width: 360px; height: auto; display: block; margin: 0 auto; }
+.dir-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+@media (max-width: 480px) { .dir-grid { grid-template-columns: repeat(2, 1fr); } }
+.dir-grid .option { text-align: center; font-size: 1.05rem; }
+.lz-field { stroke: var(--steel); fill: var(--steel); }
+.lz-v { stroke: #1f9d55; stroke-width: 3.5; }
+.lz-vh { fill: #1f9d55; }
+.lz-p { stroke: var(--text); stroke-width: 1.5; }
+.lz-t { fill: var(--text); font-family: var(--font); }
